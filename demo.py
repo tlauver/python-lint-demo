@@ -1,10 +1,7 @@
-import os
-import sys
+"""Demo Python script."""
 
-
-def calculate_total(values):
+def calculate_total(values):  # noqa: D103
     total = 0
-    unused_value = 42
     for value in values:
         total = total + value
     return total
@@ -14,5 +11,5 @@ numbers = [1, 2, 3, 4]
 result = calculate_total(numbers)
 print("The result is: " + str(result))
 
-if result == None:
+if result is None:
     print("No result")
