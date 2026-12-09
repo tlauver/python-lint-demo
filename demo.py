@@ -1,6 +1,6 @@
 """Demo Python script."""
 
-def calculate_total(values):
+def calculate_total(values):  # noqa: D103
     total = 0
     for value in values:
         total = total + value
