@@ -1,0 +1,29 @@
+#tool.ruff
+target-version = "py311"
+line-length = 120
+
+# Tell Ruff to also scan ArcGIS .pyt files
+extend-include = ["*.pyt"]
+
+[lint]
+extend-select = [
+  "F",   # correctness
+  "E",   # pycodestyle
+  "B",   # bugbear
+  "I",   # imports
+  "N",   # naming
+  "D",   # docstrings
+  "UP",  # modernization
+  "TD",  # TODO/FIXME
+]
+ignore = ["BLE001", "TRY002"]
+
+# ArcGIS Toolbox exceptions
+[lint.per-file-ignores]
+"*.pyt" = ["N802"]
+
+[lint.pydocstyle]
+convention = "google"
+
+[lint.pep8-naming]
+extend-ignore-names = ["i", "j", "k", "_"]
